@@ -16,22 +16,3 @@
     opacity: 0;
   }
 }
-function createHeart() {
-  const heart = document.createElement("div");
-  heart.classList.add("heart");
-
-  const hearts = ["💗", "💕", "❤️", "💖", "💓"];
-  heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
-
-  heart.style.left = Math.random() * 95 + "vw";
-  heart.style.fontSize = Math.random() * 15 + 15 + "px";
-  heart.style.animationDuration = Math.random() * 3 + 4 + "s";
-
-  document.body.appendChild(heart);
-
-  setTimeout(() => {
-    heart.remove();
-  }, 7000);
-}
-
-setInterval(createHeart, 300);
